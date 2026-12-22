@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+_kit
+test-results
+playwright-report
+*.zip
+.env
+.env.local
